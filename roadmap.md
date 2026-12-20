@@ -1,3 +1,4 @@
 # Current tasks
 
-- No active tasks from the previous brief. Awaiting the user's fresh prompt.
+- Rebuild the public homepage for Chopstack as a single responsive storefront-builder landing page.
+- Verify the live budget-to-cart sample, navigation anchors, signup/login preview modals, mobile layout, and build result.
